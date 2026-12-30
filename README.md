@@ -5,7 +5,7 @@
 No necesita x360ce ni Manual Transmission: es un único script con su imagen de inicio.
 
 > [!WARNING]
-> **Solo para el modo historia.** No uses mods en GTA Online: te pueden sancionar **NO LO PONGAS PARA LA ENHANCED EDITION**, está programado para la Legacy edition.
+> **Solo para el modo historia.** No uses mods en GTA Online: te pueden sancionar. **NO LO PONGAS PARA LA ENHANCED EDITION**, está programado para la Legacy edition.
 
 ## Índice
 
